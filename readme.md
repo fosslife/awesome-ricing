@@ -651,6 +651,7 @@
 - [wallpaper-generator](https://github.com/timozattol/wallpaper-generator) - A simple wallpaper generator. (python)
 - [wallset](https://github.com/terroo/wallset) - A wallpaper manager that makes it possible to put videos as wallpaper. (shell)
 - [wallsetter](https://github.com/Creator54/wallsetter) - A live wallpaper setter for linux. (shell)
+- [wallrus](https://github.com/joexk1/wallrus) - Interactive Three.js scenes as live wallpapers on Wayland (layer-shell: Hyprland, Sway, Niri, KDE) and X11, with cursor parallax and a pinnable orbit camera. (rust)
 
 ### resources (websites)
 
