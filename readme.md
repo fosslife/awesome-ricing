@@ -313,6 +313,7 @@
 - [yabar](https://github.com/geommer/yabar) - A modern and lightweight status bar for X window managers. (C)
 - [yagostatus](https://github.com/burik666/yagostatus) - Yet Another i3status replacement. (go)
 - [yambar](https://codeberg.org/dnkl/yambar) - Modular status panel for X11 and Wayland, inspired by polybar. (C)
+- [yet-another-dynamic-island](https://github.com/psycocodes/yet-another-dynamic-island) - Dynamic island overlay for Hyprland with media, Wi-Fi/Bluetooth, phone calls, calendar, tasks and wallpaper-based theming, built on Quickshell. (qml)
 
 ---
 
