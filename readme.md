@@ -643,6 +643,7 @@
 - [Nitrogen](https://github.com/l3ib/nitrogen) - Background browser and setter for X windows. (c++)
 - [Nathans-wallpaper](https://github.com/step-/nathans-wallpaper) - Desktop wallpaper setter. (shell)
 - [quickwall](https://github.com/deepjyoti30/QuickWall) - Set latest wallpapers from Unsplash from the commandline. (python)
+- [Rexon](https://github.com/wehrwolfmann/rexon) - Desktop environment manager: installs and switches desktops, applies themes, extensions and live wallpapers (Wallpaper Engine scenes and videos), and customizes Steam: startup movies, Big Picture screensaver and Points Shop backgrounds as wallpapers. (rust)
 - [setroot](https://github.com/ttzhou/setroot) - simple X background setter inspired by imlibsetroot and feh. (C)
 - [Unsplash-Random-Wallpaper-Setter](https://github.com/tymscar/Unsplash-Random-Wallpaper-Setter) - simple script that changes your wallpaper to a random image from unsplash.it (shell)
 - [Vallpaper](https://github.com/lehklu/Vallpaper) - Plasma5 wallpaper for different desktops. (QML)
