@@ -529,6 +529,7 @@
 - [base16-builder](https://github.com/base16-builder/base16-builder) - nimble command-line tool that generates themes for your favourite programs.
 - [base16 family](https://github.com/chriskempson/base16) - a collection of multiple color-schemes.
 - [bash-full-of-colors](https://github.com/slomkowski/bash-full-of-colors) - Advanced .bashrc and .bash_profile coming together with colorful output
+- [Bordeaux GNOME](https://github.com/hamza-gouda1/bordeaux-gnome) - Complete burgundy GNOME 46–49 design system with dark/light WCAG-verified variants, 15 cross-app palettes, GLSL liquid shell, and a Rust GTK4 Studio.
 - [Catppuccin](https://github.com/catppuccin/catppuccin) - Soothing pastel theme for the high-spirited!
 - [Dracula](https://github.com/dracula/dracula-theme) - A Dark theme for all the things!.
 - [everforest](https://github.com/sainnhe/everforest) - Comfortable & Pleasant Color Scheme.
