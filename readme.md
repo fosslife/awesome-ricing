@@ -269,6 +269,7 @@
 - [bumblebee-status](https://github.com/tobi-wan-kenobi/bumblebee-status) - A modular, theme-able status line generator for the i3wm. (python)
 - [cnx](https://github.com/mjkillough/cnx) - A simple X11 status bar for use with simple WMs. (rust)
 - [conky](https://github.com/brndnmtthws/conky) - Light-weight system monitor for X, Wayland, and other things, too
+- [DIYPets](https://github.com/smresponsibilities/diypets) - Animated desktop pets with custom sprites; Linux requires composited X11 or compatible XWayland. (rust)
 - [dwmbar-powerline](https://github.com/Leomv55/dwmbar-powerline) - dwmbar with powerline look. (go)
 - [dwmbar](https://github.com/thytom/dwmbar) - A Modular Status Bar for dwm. (shell)
 - [dzenbar](https://github.com/qbbr/dzenbar) - dzen2 bar w multiple monitors support. (shell)
