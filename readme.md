@@ -665,6 +665,7 @@
 - [SimpleDesktops](http://simpledesktops.com/) - Wallpaper site specfically for Miniamal and Simple Wallpapers.
 - [wallhaven](https://wallhaven.cc) - Massive walpaper website with an active comminuty.
 - [Wallpaper Cave](https://wallpapercave.com) - Wallpaper site with a larger focus on user-submitted categories for wallpapers.
+- [DesignSttock](https://designsttock.com/) - Free wallpapers, backgrounds and stock images generated with AI, commercial use, no attribution.
 
 ### Other
 
