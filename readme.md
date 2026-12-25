@@ -310,6 +310,7 @@
 - [waybar](https://github.com/Alexays/Waybar) - Highly customizable Wayland bar for Sway and Wlroots based compositors. (C++)
 - [winbar](https://github.com/jmanc3/winbar) - A familiar X11 panel/dock to ease new linux users transitio. (C++)
 - [wingpanel](https://github.com/elementary/wingpanel) - Stylish top panel that holds indicators and spawns an application launcher. (vala)
+- [Winlestia](https://github.com/lilidoxdev/winlestia) - Port of Caelestia Shell to Windows 11, with a dock, launcher, dashboard, desktop widgets and wallpaper-based colors. (C#, QML)
 - [xfce4-panel](https://gitlab.xfce.org/xfce/xfce4-panel) - A panel made for xfce , should work on most stacking wms too. (C)
 - [xmobar](https://codeberg.org/xmobar/xmobar) - A minimalistic status bar. (Haskell)
 - [yabar](https://github.com/geommer/yabar) - A modern and lightweight status bar for X window managers. (C)
