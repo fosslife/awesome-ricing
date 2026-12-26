@@ -263,6 +263,7 @@
 - [ApolloShell](https://github.com/Silvertree2010/ApolloShell) - Caelestia-inspired desktop shell for macOS with a sidebar, dock, launcher and dashboard, themed with a single CSS file. (swift)
 - [barmaid.lua](https://github.com/ColumPaget/barmaid.lua) - A status-bar generation program for dzen2, lemonbar, or the terminal. (lua)
 - [barr](https://github.com/OkayDave/barr) - Barr is a status line style generator for LemonBar. (ruby)
+- [barrette](https://github.com/Leeevai/barrette) - Notch for the top of the screen with now playing, clipboard history, a file shelf, system stats and twelve themes, for X11 and Wayland. (rust)
 - [bevelbar](https://www.uninformativ.de/git/bevelbar/file/README.html) - Draw an X11 status bar with fancy schmancy 1985-ish beveled borders. (C)
 - [blockbar](https://gitlab.com/sambazley/blockbar) - Blocks based status bar for X window managers. (C)
 - [bmpanel](https://github.com/nsf/bmpanel) - lightweight, netwm compliant, x11 panel with desktop switcher, taskbar, systray and clock. (C)
