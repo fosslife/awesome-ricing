@@ -298,6 +298,7 @@
 - [StableBar](https://github.com/Seb-GRAF/StableBar) - Customizable macOS menu bar with themes, widgets, popups and AeroSpace, yabai or OmniWM workspaces. (swift)
 - [statbar](https://github.com/pzl/statbar) - A Linux status bar, supporting multiple lightweight clients (multi-head). (C)
 - [statusbar](https://github.com/l3pp4rd/statusbar) - Statusbar for linux window manager. (go)
+- [Suave](https://github.com/VoxDroid/Suave) - Shell for Windows 11 that replaces the taskbar, Start menu, quick settings, notifications and Alt+Tab with one liquid shape, coloured by your wallpaper. (rust)
 - [taffybar](https://github.com/taffybar/taffybar) - A gtk based status bar for tiling window managers such as XMonad. (Haskell)
 - [tianbar](https://github.com/koterpillar/tianbar) - A status bar for XMonad using WebKit for rendering. (Haskell)
 - [tint2](https://gitlab.com/o9000/tint2) - A lightweight panel/taskbar for Linux and BSD. (C)
