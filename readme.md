@@ -280,6 +280,7 @@
 - [i3blocks](https://github.com/vivien/i3blocks) - A flexible scheduler for your i3bar blocks. (C)
 - [i3status-rust](https://github.com/greshake/i3status-rust) - Very resourcefriendly and feature-rich replacement for i3status. (rust)
 - [i3status](https://github.com/i3/i3status) - Generates status bar to use with i3bar, dzen2 or xmobar. (C)
+- [Kiro](https://github.com/fruyorsan/Kiro) - Taskbar replacement for Linux and Windows with a dynamic-island notch, dock, seasonal themes, widgets, AI assistants, and fullscreen auto-hide. (rust/typescript)
 - [lemonbar](https://github.com/LemonBoy/bar) - A featherweight, lemon-scented, bar based on xcb. (C)
 - [luastatus](https://github.com/shdown/luastatus) - universal status bar content generator. (C)
 - [lxpanel](https://github.com/lxde/lxpanel) - Lightweight X11 desktop panel. (C)
