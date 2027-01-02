@@ -288,6 +288,7 @@
 - [mowedline](https://github.com/retroj/mowedline) - A X status bar program. (scheme)
 - [oxbar](https://github.com/ryanflannery/oxbar) - configurable X11 status bar for OpenBSD. (C)
 - [perlpanel](https://savannah.nongnu.org/projects/perlpanel/) - Panel made for X11 wms like openbox , icewm. (perl)
+- [pillshell](https://github.com/ziuus/pillshell) - Minimal, low-memory Dynamic Island desktop shell for Hyprland using GTK4. (rust)
 - [polybar](https://github.com/polybar/polybar) - A fast and easy to use bar. (C++)
 - [polydock](https://github.com/folke/polydock) - A shiny and hackable application dock. (typescript)
 - [py3status](https://github.com/ultrabug/py3status) - py3status is an extensible i3status wrapper. (python)
